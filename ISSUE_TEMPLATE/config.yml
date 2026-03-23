@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and design discussion
+    url: https://github.com/ergosphere/ergosphere/discussions
+    about: Use Discussions for architecture questions, usage help, and open design ideas.
+  - name: Security reports
+    url: https://github.com/ergosphere/.github/security/policy
+    about: Please report vulnerabilities through our security policy process.

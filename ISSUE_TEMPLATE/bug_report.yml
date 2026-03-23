@@ -1,0 +1,89 @@
+name: Bug Report
+description: Report a reproducible issue in the Ergosphere ecosystem
+title: "[Bug] "
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before opening a new issue:
+
+        - Search existing issues/discussions first.
+        - Verify the issue still reproduces on the latest version.
+        - Include concrete reproduction steps and logs.
+
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Affected repository
+      description: Which project contains the bug?
+      options:
+        - ergosphere
+        - ergosphere-cli
+        - ergopress
+        - schematics
+        - other / unsure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area(s)
+      multiple: true
+      options:
+        - API / backend
+        - CLI
+        - Frontend / dashboard
+        - Build / deploy pipeline
+        - Runtime / agents / workers
+        - Docs
+        - Infra / CI
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps, commands, and inputs used.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Current vs expected behavior
+      description: Describe what happened, and what should have happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment information
+      description: Include OS, architecture, runtime/tool versions, and relevant configuration.
+      render: shell
+      placeholder: |
+        OS: macOS 15
+        Arch: arm64
+        Go: 1.26.x
+        Node: 22.x
+        pnpm: 10.x
+        Docker: 27.x
+        Repo/branch: ergosphere/main
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / traces / screenshots
+      description: Paste relevant logs, stack traces, or screenshots.
+    validations:
+      required: false

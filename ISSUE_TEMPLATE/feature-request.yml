@@ -1,0 +1,66 @@
+name: Feature Request
+description: Suggest a new capability or improvement for the Ergosphere ecosystem
+title: "[Feature] "
+labels: ['enhancement']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the user or operational problem first, then the proposed solution.
+
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Target repository
+      options:
+        - ergosphere
+        - ergosphere-cli
+        - ergopress
+        - schematics
+        - cross-repo / ecosystem-wide
+    validations:
+      required: true
+
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Expected impact
+      options:
+        - Low (minor QoL)
+        - Medium (clear DX/ops improvement)
+        - High (material capability unlock)
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem will this feature address?
+      description: What pain point are you solving?
+      placeholder: "Today, ... is hard because ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe the solution you'd like
+      description: Describe desired behavior, UX/API shape, and constraints if relevant.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Describe alternatives you've considered
+      description: Mention workarounds or rejected approaches.
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Links, mockups, architecture notes, or prior discussion.
+    validations:
+      required: false
