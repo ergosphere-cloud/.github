@@ -1,5 +1,5 @@
 <div align="center">
-	<img src="../media/ergosphere-mark.svg" alt="Ergosphere" width="64" height="64" />
+	<img src="../media/ergosphere-core-icon.svg" alt="Ergosphere" width="64" height="64" />
 	<h1>Ergosphere Ecosystem</h1>
 	<p>Sovereignty-first cloud tooling and platform infrastructure.</p>
 	<p>
@@ -155,12 +155,10 @@ Ergosphere repositories are open source and primarily released under [MIT](https
 ---
 
 <div align="center">
-
-	[![Website](https://img.shields.io/badge/Website-ergosphere.cloud-6366f1?style=for-the-badge)](https://ergosphere.cloud)
-	[![Docs](https://img.shields.io/badge/Docs-docs.ergosphere.io-6366f1?style=for-the-badge)](https://docs.ergosphere.io)
-	[![GitHub](https://img.shields.io/badge/GitHub-org/ergosphere-171515?style=for-the-badge&logo=github)](https://github.com/ergosphere)
-
-	<br>
+	<p>
+		<a href="https://ergosphere.cloud"><img alt="Website" src="https://img.shields.io/badge/Website-ergosphere.cloud-6366f1?style=for-the-badge" /></a>
+		<a href="https://docs.ergosphere.io"><img alt="Docs" src="https://img.shields.io/badge/Docs-docs.ergosphere.io-6366f1?style=for-the-badge" /></a>
+		<a href="https://github.com/ergosphere"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-org/ergosphere-171515?style=for-the-badge&logo=github" /></a>
+	</p>
 	<sub>Built with care by the Ergosphere community</sub>
-
 </div>
