@@ -46,8 +46,8 @@ body:
   - type: textarea
     id: repro
     attributes:
-      label: Steps to reproduce
-      description: Exact steps, commands, and inputs used.
+      label: To Reproduce
+      description: A step-by-step description of how to reproduce the issue, or a link to a reproducible repository.
       placeholder: |
         1. ...
         2. ...
@@ -58,16 +58,17 @@ body:
   - type: textarea
     id: expected
     attributes:
-      label: Current vs expected behavior
-      description: Describe what happened, and what should have happened.
+      label: Current vs. Expected behavior
+      description: A clear and concise description of what happened and what you expected to happen.
+      placeholder: Following the steps above, I expected A but observed B.
     validations:
       required: true
 
   - type: textarea
     id: environment
     attributes:
-      label: Environment information
-      description: Include OS, architecture, runtime/tool versions, and relevant configuration.
+      label: Provide environment information
+      description: Please include OS, architecture, and relevant tool/runtime versions.
       render: shell
       placeholder: |
         OS: macOS 15
@@ -83,7 +84,8 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: Logs / traces / screenshots
-      description: Paste relevant logs, stack traces, or screenshots.
+      label: Additional context
+      description: Any extra information that might help us investigate.
+      placeholder: Attach logs, stack traces, screenshots, or links to failing runs.
     validations:
       required: false

@@ -1,13 +1,11 @@
 <div align="center">
+	<img src="https://raw.githubusercontent.com/ergosphere/.github/main/media/ergosphere-mark.svg" alt="Ergosphere" width="64" height="64">
 
-# Ergosphere Ecosystem
-
-Sovereignty-first cloud tooling and platform infrastructure.
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Go](https://img.shields.io/badge/Go-1.26+-00ADD8.svg?logo=go&logoColor=white)](https://go.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000.svg?logo=next.js)](https://nextjs.org/)
+	[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+	[![Go](https://img.shields.io/badge/Go-1.26+-00ADD8.svg?logo=go&logoColor=white)](https://go.dev/)
+	[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+	[![Next.js](https://img.shields.io/badge/Next.js-16-000000.svg?logo=next.js)](https://nextjs.org/)
+	[![GitHub stars](https://img.shields.io/github/stars/ergosphere/ergosphere.svg?logo=github)](https://github.com/ergosphere/ergosphere/stargazers)
 
 </div>
 
@@ -15,71 +13,152 @@ Sovereignty-first cloud tooling and platform infrastructure.
 
 ## Overview
 
-Ergosphere is a sovereignty-first platform ecosystem for building, deploying, and operating workloads across managed and self-hosted infrastructure.
+**Ergosphere** is a sovereignty-first cloud ecosystem for building, deploying, and operating workloads across managed and self-hosted environments.
 
-**Core promise:** start managed for speed, eject anytime for full control.
+**Why Ergosphere?**
+- Start managed, eject anytime without workflow rewrites
+- Unified CLI, API, and UI experience across repositories
+- Production-oriented deployment, observability, and control primitives
 
-## Ecosystem Projects
-
-| Project | Description |
-|---------|-------------|
-| [`ergosphere`](https://github.com/ergosphere/ergosphere) | Core PaaS platform: control plane, deployment engine, frontend, workers |
-| [`ergosphere-cli`](https://github.com/ergosphere/ergosphere-cli) | Standalone CLI for auth, deploy, status, logs, and environment workflows |
-| [`ergopress`](https://github.com/ergosphere/ergopress) | Documentation framework and publishing tooling |
-| [`schematics`](https://github.com/ergosphere/schematics) | Service blueprints and stack schematics for rapid bootstrap |
-
-## Pillars
+## Key Capabilities
 
 <table>
 <tr>
 <td width="50%">
 
-### Sovereignty
-- No forced lock-in architecture
-- Self-hosted and managed-compatible workflows
-- Portable deployment model
+### Platform Operations
+- Project and service lifecycle management
+- Build/deploy orchestration with runtime visibility
+- Domain and routing management
+- Managed resource integration (DB/Redis)
 
-### Operations
-- Production-oriented deployment flows
-- Real-time logs and status visibility
-- Clear failure surfaces and diagnostics
+### Sovereign Runtime
+- Self-hosted and managed-compatible architecture
+- Agent-based execution model
+- Explicit control plane / compute plane separation
+- Portable deployment patterns
 
 </td>
 <td width="50%">
 
 ### Developer Experience
-- CLI + API + UI consistency
-- Monorepo-friendly workflows
-- Automation-ready interfaces
+- End-to-end CLI workflows (`login`, `up`, `deploy`, `logs`)
+- Monorepo-aware delivery patterns
+- Real-time diagnostics and machine-readable output
+- Automation-friendly interfaces and CI wiring
 
-### Open Source
-- Public roadmap and contribution pathways
-- Repo-level specialization with shared standards
-- Community-driven improvements
+### Ecosystem Building Blocks
+- Core platform repository
+- Standalone CLI distribution pipelines
+- Documentation framework/tooling
+- Reusable stack schematics
 
 </td>
 </tr>
 </table>
 
+## Tech Stack
+
+<div align="center">
+
+| Technology | Description |
+|------------|-------------|
+| ![Go](https://img.shields.io/badge/Go-Backend%20APIs-00ADD8?style=for-the-badge&logo=go&logoColor=white) | Backend services and control plane logic |
+| ![Next.js](https://img.shields.io/badge/Next.js-Frontend-000000?style=for-the-badge&logo=next.js) | Dashboard and web platform |
+| ![TypeScript](https://img.shields.io/badge/TypeScript-Tooling-3178C6?style=for-the-badge&logo=typescript&logoColor=white) | Frontend and developer tooling |
+| ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Data-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) | Metadata and application state |
+| ![Docker](https://img.shields.io/badge/Docker-Runtime-2496ED?style=for-the-badge&logo=docker&logoColor=white) | Build and runtime execution |
+
+</div>
+
+## Projects
+
+| Project | Install / Access |
+|---------|------------------|
+| [![Core](https://img.shields.io/badge/ergosphere/core-111827?style=flat-square&logo=github)](https://github.com/ergosphere/ergosphere) | Platform source and deployment system |
+| [![CLI](https://img.shields.io/badge/ergosphere/cli-4A4A4A?style=flat-square&logo=windowsterminal&logoColor=white)](https://github.com/ergosphere/ergosphere-cli) | `go install github.com/ergosphere/ergosphere-cli@latest` |
+| [![Ergopress](https://img.shields.io/badge/ergosphere/ergopress-2563EB?style=flat-square&logo=github)](https://github.com/ergosphere/ergopress) | Docs framework and publishing tooling |
+| [![Schematics](https://img.shields.io/badge/ergosphere/schematics-7C3AED?style=flat-square&logo=github)](https://github.com/ergosphere/schematics) | Prebuilt stack blueprints |
+
+## Quick Start
+
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://api.iconify.design/lucide:download.svg?color=%236366f1" width="48"><br>
+<strong>1. Install CLI</strong><br>
+<code>brew install ergosphere/tap/ergosphere</code>
+</td>
+<td align="center" width="25%">
+<img src="https://api.iconify.design/lucide:log-in.svg?color=%236366f1" width="48"><br>
+<strong>2. Authenticate</strong><br>
+<code>ergosphere login</code>
+</td>
+<td align="center" width="25%">
+<img src="https://api.iconify.design/lucide:rocket.svg?color=%236366f1" width="48"><br>
+<strong>3. Deploy</strong><br>
+<code>ergosphere up --watch</code>
+</td>
+<td align="center" width="25%">
+<img src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%236366f1" width="48"><br>
+<strong>4. Observe</strong><br>
+<code>ergosphere status</code>
+</td>
+</tr>
+</table>
+
+### Example: CLI Workflow
+
+```bash
+ergosphere login
+ergosphere up --watch
+ergosphere logs --follow
+```
+
 ## Documentation
+
+<div align="center">
 
 | Resource | Link |
 |----------|------|
-| Platform setup | [`ergosphere/SETUP.md`](https://github.com/ergosphere/ergosphere/blob/main/SETUP.md) |
-| Deployment guide | [`ergosphere/README_DEPLOYMENT.md`](https://github.com/ergosphere/ergosphere/blob/main/README_DEPLOYMENT.md) |
-| CLI docs | [`ergosphere-cli/README.md`](https://github.com/ergosphere/ergosphere-cli/blob/main/README.md) |
-| CLI docs portal | [docs.ergosphere.io](https://docs.ergosphere.io) |
+| Platform setup | [ergosphere/SETUP.md](https://github.com/ergosphere/ergosphere/blob/main/SETUP.md) |
+| Deployment guide | [ergosphere/README_DEPLOYMENT.md](https://github.com/ergosphere/ergosphere/blob/main/README_DEPLOYMENT.md) |
+| CLI reference | [ergosphere-cli/README.md](https://github.com/ergosphere/ergosphere-cli/blob/main/README.md) |
+| Docs portal | [docs.ergosphere.io](https://docs.ergosphere.io) |
+
+</div>
 
 ## Contributing
 
-Contributions are welcome across all repositories in this organization.
+<div align="center">
 
-- [`CONTRIBUTING.md`](https://github.com/ergosphere/.github/blob/main/CONTRIBUTING.md)
-- [`SECURITY.md`](https://github.com/ergosphere/.github/blob/main/SECURITY.md)
-- [`SUPPORT.md`](https://github.com/ergosphere/.github/blob/main/SUPPORT.md)
+[![Contributors](https://img.shields.io/github/contributors/ergosphere/ergosphere.svg?logo=github)](https://github.com/ergosphere/ergosphere/graphs/contributors)
+[![Issues](https://img.shields.io/github/issues/ergosphere/ergosphere.svg?logo=github)](https://github.com/ergosphere/ergosphere/issues)
+[![Pull Requests](https://img.shields.io/github/issues-pr/ergosphere/ergosphere.svg?logo=github)](https://github.com/ergosphere/ergosphere/pulls)
+
+</div>
+
+We welcome contributions! See our [Contributing Guide](https://github.com/ergosphere/.github/blob/main/CONTRIBUTING.md).
+
+| Type | Action |
+|------|--------|
+| Bug Report | [Open Issue](https://github.com/ergosphere/ergosphere/issues/new/choose) |
+| Feature Request | [Open Issue](https://github.com/ergosphere/ergosphere/issues/new/choose) |
+| Questions | [Start Discussion](https://github.com/ergosphere/ergosphere/discussions) |
+
+## License
+
+Ergosphere repositories are open source and primarily released under [MIT](https://opensource.org/licenses/MIT) unless stated otherwise per repository.
 
 ---
 
 <div align="center">
-	<sub>Built with care by the Ergosphere community.</sub>
+
+	[![Website](https://img.shields.io/badge/Website-ergosphere.cloud-6366f1?style=for-the-badge)](https://ergosphere.cloud)
+	[![Docs](https://img.shields.io/badge/Docs-docs.ergosphere.io-6366f1?style=for-the-badge)](https://docs.ergosphere.io)
+	[![GitHub](https://img.shields.io/badge/GitHub-org/ergosphere-171515?style=for-the-badge&logo=github)](https://github.com/ergosphere)
+
+	<br>
+	<sub>Built with care by the Ergosphere community</sub>
+
 </div>

@@ -1,19 +1,18 @@
 ## Summary
 
-<!-- Provide a concise summary of what changed and why. -->
+<!-- Provide a short summary of your changes and the motivation behind them. -->
 
 ## Related Issues
 
-<!-- Example: Fixes #123, Closes #456 -->
+<!-- List any related issues, e.g. Fixes #123 or Closes #456 -->
 
 ## Type of Change
 
 - [ ] Bug fix
-- [ ] Feature
+- [ ] New feature
 - [ ] Breaking change
 - [ ] Refactor
-- [ ] Docs
-- [ ] CI / DevEx
+- [ ] Other (please describe):
 
 ## Checklist
 
@@ -21,18 +20,18 @@
 
 - [ ] I have read the [CONTRIBUTING.md](https://github.com/ergosphere/.github/blob/main/CONTRIBUTING.md)
 - [ ] My changes follow project style/conventions
-- [ ] Tests added/updated where applicable
-- [ ] I validated locally (lint/build/test where relevant)
-- [ ] Documentation updated when behavior changed
-- [ ] Relevant issues are linked
+- [ ] I have added tests where applicable
+- [ ] I have tested my changes locally
+- [ ] I have linked relevant issues
+- [ ] I have added screenshots for UI changes (if applicable)
 
 ## Impact / Risk
 
 <!-- Mention migration, compatibility, performance, or operational concerns. -->
 
-## Screenshots / Logs (if relevant)
+## Screenshots (if applicable)
 
-<!-- Include before/after screenshots or key logs if helpful. -->
+<!-- Add before/after screenshots or GIFs here -->
 
 ## Additional Context
 
