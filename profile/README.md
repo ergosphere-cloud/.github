@@ -1,12 +1,14 @@
 <div align="center">
-	<img src="https://raw.githubusercontent.com/ergosphere/.github/main/media/ergosphere-mark.svg" alt="Ergosphere" width="64" height="64">
-
-	[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-	[![Go](https://img.shields.io/badge/Go-1.26+-00ADD8.svg?logo=go&logoColor=white)](https://go.dev/)
-	[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-	[![Next.js](https://img.shields.io/badge/Next.js-16-000000.svg?logo=next.js)](https://nextjs.org/)
-	[![GitHub stars](https://img.shields.io/github/stars/ergosphere/ergosphere.svg?logo=github)](https://github.com/ergosphere/ergosphere/stargazers)
-
+	<img src="../media/ergosphere-mark.svg" alt="Ergosphere" width="64" height="64" />
+	<h1>Ergosphere Ecosystem</h1>
+	<p>Sovereignty-first cloud tooling and platform infrastructure.</p>
+	<p>
+		<a href="https://opensource.org/licenses/MIT"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green.svg" /></a>
+		<a href="https://go.dev/"><img alt="Go" src="https://img.shields.io/badge/Go-1.26+-00ADD8.svg?logo=go&logoColor=white" /></a>
+		<a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.x-3178C6.svg?logo=typescript&logoColor=white" /></a>
+		<a href="https://nextjs.org/"><img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-000000.svg?logo=next.js" /></a>
+		<a href="https://github.com/ergosphere/ergosphere/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ergosphere/ergosphere.svg?logo=github" /></a>
+	</p>
 </div>
 
 ---
