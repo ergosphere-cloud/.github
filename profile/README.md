@@ -4,7 +4,7 @@
 	<p>Sovereignty-first cloud tooling and platform infrastructure.</p>
 	<p>
 		<a href="https://opensource.org/licenses/MIT"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green.svg" /></a>
-		<a href="https://go.dev/"><img alt="Go" src="https://img.shields.io/badge/Go-1.26+-00ADD8.svg?logo=go&logoColor=white" /></a>
+		<a href="https://go.dev/"><img alt="Go" src="https://img.shields.io/badge/Go-1.26.5+-00ADD8.svg?logo=go&logoColor=white" /></a>
 		<a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.x-3178C6.svg?logo=typescript&logoColor=white" /></a>
 		<a href="https://nextjs.org/"><img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-000000.svg?logo=next.js" /></a>
 		<a href="https://github.com/ergosphere/ergosphere/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ergosphere/ergosphere.svg?logo=github" /></a>

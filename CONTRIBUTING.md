@@ -1,6 +1,6 @@
 # Contributing to Ergosphere
 
-Thanks for contributing — seriously, you’re awesome.
+Thanks for contributing - seriously, you’re awesome.
 
 This repository stores organization-level defaults used across Ergosphere projects.
 
