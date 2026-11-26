@@ -1,12 +1,1 @@
-<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="g1" x1="32" y1="32" x2="224" y2="224" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0EA5E9"/>
-      <stop offset="1" stop-color="#7C3AED"/>
-    </linearGradient>
-  </defs>
-  <rect x="16" y="16" width="224" height="224" rx="56" fill="#0B1020"/>
-  <circle cx="128" cy="128" r="72" stroke="url(#g1)" stroke-width="16"/>
-  <path d="M84 128H172" stroke="url(#g1)" stroke-width="16" stroke-linecap="round"/>
-  <path d="M128 84V172" stroke="url(#g1)" stroke-width="16" stroke-linecap="round"/>
-</svg>
+<svg fill="none" height="256" viewBox="0 0 256 256" width="256" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><linearGradient id="a" gradientUnits="userSpaceOnUse" x1="32" x2="224" y1="32" y2="224"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><rect fill="#0b1020" height="224" rx="56" width="224" x="16" y="16"/><g stroke="url(#a)" stroke-width="16"><circle cx="128" cy="128" r="72"/><path d="m84 128h88" stroke-linecap="round"/><path d="m128 84v88" stroke-linecap="round"/></g></svg>
